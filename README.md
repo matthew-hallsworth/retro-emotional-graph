@@ -1,5 +1,7 @@
 # Retro mood graph
 
+https://matthew-hallsworth.github.io/retro-emotional-graph/retro-emotional-graph.html
+
 A single-file web page for running an "emotional journey" retrospective. Each person draws a line showing how they felt over a sprint (or any period), locks it, and pins notes to the moments they want to talk about.
 
 There is no build step, no server and nothing to install. Everything lives in `retro-emotional-graph.html`.
